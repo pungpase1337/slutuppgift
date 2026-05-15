@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>JavaScript kurs</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h2>JavaScript</h2>
+
+            <a href="index.html">Hem</a>
+            <a class="active" href="ovning1.html">Variabler</a>
+            <a href="ovning2.html">Funktioner</a>
+            <a href="ovning3.html">Operators</a>
+            <a href="ovning4.html">If-satser</a>
+            <a href="ovning5.html">Loops</a>
+            <a href="ovning6.html">Arrays</a>
+        </aside>
+
+        <main class="content">
+
+            <h1>Grunder: Variabler</h1>
+
+           <p>JavaScript är ett programmeringsspråk som används för att skapa dynamiska webbsidor. Det är ett script-språk som körs i webbläsaren och används för att lägga till interaktivitet till webbsidor. Det går även att använda för att skapa server-side applikationer.</p>
+        
+        <p>JavaScript har en enkel och lättförståelig syntax. </p>
+
+        <div class="codeblock">
+     <pre><code>
+    // Detta är en kommentar i JavaScript
+    const name = "Alice"; // En sträng
+    let age = 30; // Ett nummer
+    let isStudent = true; // En boolean
+    let fruits = ["apple", "banana", "cherry"]; // En array
+    let person = {name: "Alice", age: 30}; // Ett objekt
+    </code></pre>
+        </div>
+
+        <p>En variabel är en plats i minnet där ett värde kan lagras. I JavaScript används nyckelordet <strong>let</strong> eller <strong>const</strong> för att deklarera en variabel. Skillnaden mellan dem är att <strong>let</strong> skapar en variabel som kan ändras, medan <strong>const</strong> skapar en variabel som inte kan ändras efter att den har deklarerats. En variabel kan tilldelas ett värde med hjälp av tilldelningstecknet (=) och kan sedan användas i koden. Exempelvis variablen "name" i kodblocket ovan har värdet "Alice". Till exempel console.log(name) hade skrivit ut "Alice". Det finns flera typer av variabler i JavaScript, inklusive strängar, nummer, booleans, arrays och objekt.</p>
+        <h3>String variabler (strängar): </h3>
+        <ul>
+            <li>En sträng är en sekvens av tecken, t.ex. "Hello, World!"</li>
+            <li>Strängar kan skapas med hjälp av citationstecken (") eller apostrofar (')</li>
+            <li>Strängar kan innehålla vilka tecken som helst</li>
+        </ul>
+
+        <h3>Number variabler (nummer): </h3>
+        <ul>
+            <li>Nummer kan vara heltal eller decimaltal</li>
+            <li>Nummer kan skapas utan citationstecken</li>
+            <li>Nummer kan användas i matematiska operationer</li>
+        </ul>
+
+        <h3>Boolean variabler (booleans): </h3>
+        <ul>
+            <li>Booleans kan bara ha två värden: true eller false</li>
+            <li>Booleans skapas utan citationstecken</li>
+            <li>Booleans används ofta i villkor och loopar</li>
+        </ul>
+
+        <h3>Array variabler (arrayer): </h3>
+        <ul>
+            <li>Arrayer är en samling av värden, t.ex. [1, 2, 3] eller ["apple", "banana", "cherry"]</li>
+            <li>Arrayer kan innehålla vilka datatyper som helst</li>
+            <li>Arrayer har en index-baserad struktur, där varje element har en position</li>
+        </ul>
+
+        <h3>Object variabler (objekt): </h3>
+        <ul>
+            <li>Objekt är en samling av nyckel-värde-par, t.ex. {name: "Alice", age: 30}</li>
+            <li>Objekt kan innehålla vilka datatyper som helst</li>
+            <li>Objekt kan ha metoder (funktioner) som tillhör dem</li>
+        </ul>
+
+
+
+
+        <div class="quiz">
+
+            <h2>Quiz</h2>
+
+            <p><strong>Fråga 1:</strong> Vad används <strong>let</strong> till?</p>
+
+            <label><input type="radio" name="q1" value="a"> För att skapa variabler</label><br>
+            <label><input type="radio" name="q1" value="b"> För att skapa arrays</label><br>
+            <label><input type="radio" name="q1" value="c"> För att loopa kod</label><br>
+
+            <br>
+
+            <p><strong>Fråga 2:</strong> Vilken typ av variabler kan inte ändras?</p>
+
+            <label><input type="radio" name="q2" value="a"> let</label><br>
+            <label><input type="radio" name="q2" value="b"> var</label><br>
+            <label><input type="radio" name="q2" value="c"> const</label><br>
+
+            <br>
+
+            <button onclick="checkQuiz(['a','c'])">
+                Kontrollera svar
+            </button>
+
+            <p id="quiz-result"></p>
+
+        </div>
+        </main>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+
+</html>

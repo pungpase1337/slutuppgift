@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript kurs - Loops</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h2>JavaScript</h2>
+
+            <a href="index.html">Hem</a>
+            <a href="ovning1.html">Variabler</a>
+            <a href="ovning2.html">Funktioner</a>
+            <a href="ovning3.html">Operators</a>
+            <a href="ovning4.html">If-satser</a>
+            <a class="active" href="ovning5.html">Loops</a>
+            <a href="ovning6.html">Arrays</a>
+        </aside>
+
+        <main class="content">
+
+            <h1>Grunder: Loops</h1>
+
+            <p>
+                Loops används för att köra samma kod flera gånger.
+                De är väldigt användbara när man vill upprepa något utan att skriva samma kod om och om igen.
+            </p>
+
+            <ul>
+                <li>Loops kan repetera kod automatiskt</li>
+                <li>De används ofta tillsammans med arrayer och villkor</li>
+                <li>Loops sparar mycket tid och kod</li>
+                <li>Det finns flera olika typer av loops i JavaScript</li>
+            </ul>
+
+            <h2>For-loop</h2>
+
+            <p>
+                En <strong>for-loop</strong> används när man vet hur många gånger något ska upprepas.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+for (let i = 0; i < 5; i++) {
+    console.log(i);
+}
+</code></pre>
+            </div>
+
+            <p>
+                Loopen ovan skriver ut siffrorna 0 till 4 i konsolen.
+            </p>
+
+            <ul>
+                <li><strong>let i = 0</strong> skapar startvärdet</li>
+                <li><strong>i < 5</strong> är villkoret</li>
+                <li><strong>i++</strong> ökar värdet med 1 varje gång</li>
+            </ul>
+
+            <h2>While-loop</h2>
+
+            <p>
+                En <strong>while-loop</strong> fortsätter köra så länge ett villkor är sant.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let number = 0;
+
+while (number < 5) {
+    console.log(number);
+    number++;
+}
+</code></pre>
+            </div>
+
+            <p>
+                Loopen fortsätter tills variabeln <strong>number</strong> inte längre är mindre än 5.
+            </p>
+
+            <h2>Do while-loop</h2>
+
+            <p>
+                En <strong>do while-loop</strong> fungerar nästan som en while-loop,
+                men koden körs alltid minst en gång.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let count = 0;
+
+do {
+    console.log(count);
+    count++;
+} while (count < 5);
+</code></pre>
+            </div>
+
+            <ul>
+                <li>Koden körs först</li>
+                <li>Villkoret kontrolleras efteråt</li>
+            </ul>
+
+            <h2>Loopa genom arrayer</h2>
+
+            <p>
+                Loops används ofta tillsammans med arrayer för att gå igenom flera värden.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let fruits = ["Apple", "Banana", "Orange"];
+
+for (let i = 0; i < fruits.length; i++) {
+    console.log(fruits[i]);
+}
+</code></pre>
+            </div>
+
+            <p>
+                Här går loopen igenom alla värden i arrayen och skriver ut dem.
+            </p>
+
+            <h2>For...of-loop</h2>
+
+            <p>
+                JavaScript har också en enklare loop för arrayer som heter <strong>for...of</strong>.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let colors = ["Red", "Blue", "Green"];
+
+for (let color of colors) {
+    console.log(color);
+}
+</code></pre>
+            </div>
+
+            <p>
+                Den här typen av loop är lättare att läsa när man arbetar med arrayer.
+            </p>
+
+            <h2>Oändliga loops</h2>
+
+            <p>
+                Man måste vara försiktig med loops.
+                Om villkoret aldrig blir falskt kan programmet fastna i en oändlig loop.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+while (true) {
+    console.log("Detta fortsätter för alltid!");
+}
+</code></pre>
+            </div>
+
+            <p>
+                Denna loop tar aldrig slut eftersom villkoret alltid är sant.
+            </p>
+
+            <h2>Sammanfattning</h2>
+
+            <p>
+                Loops används för att repetera kod och är en viktig del av programmering.
+                De hjälper oss att skriva effektivare och kortare kod.
+            </p>
+
+            <ul>
+                <li><strong>for</strong> används när man vet antal repetitioner</li>
+                <li><strong>while</strong> används när ett villkor styr loopen</li>
+                <li><strong>do while</strong> kör minst en gång</li>
+                <li><strong>for...of</strong> används ofta med arrayer</li>
+            </ul>
+
+
+            <div class="quiz">
+
+            <h2>Quiz</h2>
+
+            <p><strong>Fråga 1:</strong> Vad används loops till?</p>
+
+            <label><input type="radio" name="q1" value="a"> Skapa variabler</label><br>
+            <label><input type="radio" name="q1" value="b"> Upprepa kod</label><br>
+            <label><input type="radio" name="q1" value="c"> Jämför värden</label><br>
+
+            <br>
+
+            <p><strong>Fråga 2:</strong> Vad gör i++ i en <strong>for</strong>-loop?</p>
+
+            <label><input type="radio" name="q2" value="a"> Minskar värdet</label><br>
+            <label><input type="radio" name="q2" value="b"> Ökar värdet</label><br>
+            <label><input type="radio" name="q2" value="c"> Stoppar loopen</label><br>
+
+            <br>
+
+            <button onclick="checkQuiz(['b','b'])">
+                Kontrollera svar
+            </button>
+
+            <p id="quiz-result"></p>
+
+        </div> 
+        </main>
+
+    </div>
+<script src="quiz.js"></script>
+</body>
+</html>

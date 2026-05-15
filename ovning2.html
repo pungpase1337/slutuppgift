@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>JavaScript kurs</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h2>JavaScript</h2>
+
+           <a href="index.html">Hem</a>
+            <a href="ovning1.html">Variabler</a>
+            <a class="active" href="ovning2.html">Funktioner</a>
+            <a href="ovning3.html">Operators</a>
+            <a href="ovning4.html">If-satser</a>
+            <a href="ovning5.html">Loops</a>
+            <a href="ovning6.html">Arrays</a>
+        </aside>
+
+        <main class="content">
+
+             <h1>Grunder: Funktioner</h1>
+
+        <p>En funktion är en block av kod som kan återanvändas och köras när den anropas. I JavaScript kan funktioner deklareras på flera sätt, inklusive funktionsdeklarationer, funktionsuttryck och arrow-funktioner. Funktioner kan ta emot argument och returnera värden. De används för att organisera och strukturera koden, samt för att utföra specifika uppgifter eller beräkningar.</p>
+
+        <div class="codeblock">
+    <pre><code>
+     // Detta är en funktion i JavaScript
+    function greet(name) {
+         return "Hello, " + name + "!";
+     }
+
+     greet("Alice"); // Anropar funktionen och returnerar "Hello, Alice!"
+    </code></pre>
+        </div>
+
+        <p>Funktionen "greet" i kodblocket ovan tar ett argument "name" och returnerar en hälsningssträng. För att anropa funktionen kan man använda syntaxen greet("Alice"), vilket skulle returnera "Hello, Alice!". Funktioner kan också vara anonyma och tilldelas till variabler, eller skrivas som arrow-funktioner för kortare syntax. De är en grundläggande byggsten i JavaScript och används i nästan alla aspekter av programmering i språket.</p>
+
+        <p>En arrow funktion ser ut så här:</p>
+        <div class="codeblock">
+    <pre><code>
+    const greet = (name) => {
+            return "Hello, " + name + "!";
+    };
+
+    greet("Alice"); // Anropar funktionen och returnerar "Hello, Alice!"
+    </code></pre>
+        </div>
+        <p>Arrow-funktioner är en mer kompakt syntax för att skriva funktioner i JavaScript. De har också några skillnader i hur de hanterar "this"-värdet jämfört med vanliga funktionsdeklarationer. Arrow-funktioner är särskilt användbara för korta funktioner eller när man vill behålla det omgivande "this"-värdet, som i callbacks eller metoder i objekt.</p>
+
+
+        <div class="quiz">
+
+            <h2>Quiz</h2>
+
+            <p><strong>Fråga 1:</strong> Vad är en funktion?</p>
+
+            <label><input type="radio" name="q1" value="a"> En uppsättning kod som kan återanvändas</label><br>
+            <label><input type="radio" name="q1" value="b"> En variabel</label><br>
+            <label><input type="radio" name="q1" value="c"> En loop</label><br>
+
+            <br>
+
+            <p><strong>Fråga 2:</strong> Vad gör return i en funktion?</p>
+
+            <label><input type="radio" name="q2" value="a"> Stoppar programmet helt</label><br>
+            <label><input type="radio" name="q2" value="b"> Skickar tillbaka ett värde</label><br>
+            <label><input type="radio" name="q2" value="c"> Skapar en variabel</label><br>
+
+            <br>
+
+            <button onclick="checkQuiz(['a','b'])">
+                Kontrollera svar
+            </button>
+
+            <p id="quiz-result"></p>
+
+        </div>  
+        </main>
+
+    </div>
+<script src="quiz.js"></script>
+</body>
+</html>

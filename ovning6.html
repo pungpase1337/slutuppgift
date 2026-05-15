@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript kurs - Arrays</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h2>JavaScript</h2>
+
+            <a href="index.html">Hem</a>
+            <a href="ovning1.html">Variabler</a>
+            <a href="ovning2.html">Funktioner</a>
+            <a href="ovning3.html">Operators</a>
+            <a href="ovning4.html">If-satser</a>
+            <a href="ovning5.html">Loops</a>
+            <a class="active" href="ovning6.html">Arrays</a>
+        </aside>
+
+        <main class="content">
+
+            <h1>Grunder: Arrays</h1>
+
+            <p>
+                En array är en samling av flera värden i en enda variabel.
+                Arrays används väldigt ofta i JavaScript för att lagra listor med data.
+            </p>
+
+            <ul>
+                <li>Kan innehålla flera värden</li>
+                <li>Värden sparas i ordning</li>
+                <li>Varje värde har ett index</li>
+                <li>Arrays kan innehålla olika datatyper</li>
+            </ul>
+
+            <h2>Skapa en array</h2>
+
+            <p>
+                Arrays skapas med hakparenteser <strong>[]</strong>.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let fruits = ["Apple", "Banana", "Orange"];
+</code></pre>
+            </div>
+
+            <p>
+                Här innehåller arrayen tre olika strängar.
+            </p>
+
+            <h2>Index i arrays</h2>
+
+            <p>
+                Varje värde i en array har ett index.
+                Index börjar alltid på <strong>0</strong>.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let fruits = ["Apple", "Banana", "Orange"];
+
+console.log(fruits[0]);
+console.log(fruits[1]);
+console.log(fruits[2]);
+</code></pre>
+            </div>
+
+            <ul>
+                <li><strong>fruits[0]</strong> returnerar "Apple"</li>
+                <li><strong>fruits[1]</strong> returnerar "Banana"</li>
+                <li><strong>fruits[2]</strong> returnerar "Orange"</li>
+            </ul>
+
+            <h2>Ändra värden i en array</h2>
+
+            <p>
+                Man kan ändra värden genom att använda deras index.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let fruits = ["Apple", "Banana", "Orange"];
+
+fruits[1] = "Pear";
+
+console.log(fruits);
+</code></pre>
+            </div>
+
+            <p>
+                Här ändras värdet "Banana" till "Pear".
+            </p>
+
+            <h2>Lägga till värden</h2>
+
+            <p>
+                Metoden <strong>push()</strong> används för att lägga till ett nytt värde sist i arrayen.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let fruits = ["Apple", "Banana"];
+
+fruits.push("Orange");
+
+console.log(fruits);
+</code></pre>
+            </div>
+
+            <ul>
+                <li><strong>push()</strong> lägger till ett nytt värde</li>
+                <li>Det nya värdet placeras sist i arrayen</li>
+            </ul>
+
+            <h2>Ta bort värden</h2>
+
+            <p>
+                Metoden <strong>pop()</strong> tar bort det sista värdet i arrayen.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let fruits = ["Apple", "Banana", "Orange"];
+
+fruits.pop();
+
+console.log(fruits);
+</code></pre>
+            </div>
+
+            <p>
+                Efter att <strong>pop()</strong> körts finns "Orange" inte längre kvar.
+            </p>
+
+            <h2>Array length</h2>
+
+            <p>
+                Egenskapen <strong>length</strong> används för att få reda på hur många värden arrayen innehåller.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let fruits = ["Apple", "Banana", "Orange"];
+
+console.log(fruits.length);
+</code></pre>
+            </div>
+
+            <p>
+                Detta skriver ut siffran <strong>3</strong>.
+            </p>
+
+            <h2>Loopa genom arrays</h2>
+
+            <p>
+                Loops används ofta tillsammans med arrays för att läsa alla värden.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let fruits = ["Apple", "Banana", "Orange"];
+
+for (let i = 0; i < fruits.length; i++) {
+    console.log(fruits[i]);
+}
+</code></pre>
+            </div>
+
+            <p>
+                Loopen går igenom alla värden i arrayen och skriver ut dem ett efter ett.
+            </p>
+
+            <h2>For...of med arrays</h2>
+
+            <p>
+                Ett enklare sätt att loopa genom arrays är att använda <strong>for...of</strong>.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let fruits = ["Apple", "Banana", "Orange"];
+
+for (let fruit of fruits) {
+    console.log(fruit);
+}
+</code></pre>
+            </div>
+
+            <p>
+                Den här typen av loop är lättare att läsa och används ofta i modern JavaScript.
+            </p>
+
+            <h2>Arrays med olika datatyper</h2>
+
+            <p>
+                Arrays kan innehålla flera olika typer av data samtidigt.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let mixed = [
+    "Hello",
+    42,
+    true,
+    ["Apple", "Banana"]
+];
+
+console.log(mixed);
+</code></pre>
+            </div>
+
+            <h2>Sammanfattning</h2>
+
+            <p>
+                Arrays används för att lagra flera värden i en enda variabel.
+                De är en av de viktigaste datastrukturerna i JavaScript.
+            </p>
+
+            <ul>
+                <li>Arrays använder hakparenteser <strong>[]</strong></li>
+                <li>Index börjar på 0</li>
+                <li><strong>push()</strong> lägger till värden</li>
+                <li><strong>pop()</strong> tar bort värden</li>
+                <li><strong>length</strong> visar arrayens storlek</li>
+            </ul>
+
+
+              <div class="quiz">
+
+            <h2>Quiz</h2>
+
+            <p><strong>Fråga 1:</strong> Vad är en array?</p>
+
+            <label><input type="radio" name="q1" value="a"> En lista med värden</label><br>
+            <label><input type="radio" name="q1" value="b"> En funktion</label><br>
+            <label><input type="radio" name="q1" value="c"> En loop</label><br>
+
+            <br>
+
+            <p><strong>Fråga 2:</strong> Vilket index börjar en array på?</p>
+
+            <label><input type="radio" name="q2" value="a"> 1</label><br>
+            <label><input type="radio" name="q2" value="b"> -1</label><br>
+            <label><input type="radio" name="q2" value="c"> 0</label><br>
+
+            <br>
+
+            <button onclick="checkQuiz(['a','c'])">
+                Kontrollera svar
+            </button>
+
+            <p id="quiz-result"></p>
+
+        </div> 
+        </main>
+
+    </div>
+<script src="quiz.js"></script>
+</body>
+</html>

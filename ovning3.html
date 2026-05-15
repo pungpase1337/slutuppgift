@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript kurs - Operators</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h2>JavaScript</h2>
+
+            <a href="index.html">Hem</a>
+            <a href="ovning1.html">Variabler</a>
+            <a href="ovning2.html">Funktioner</a>
+            <a class="active" href="ovning3.html">Operators</a>
+            <a href="ovning4.html">If-satser</a>
+            <a href="ovning5.html">Loops</a>
+            <a href="ovning6.html">Arrays</a>
+        </aside>
+
+        <main class="content">
+
+            <h1>Grunder: Operators</h1>
+
+            <p>
+                Operators är symboler eller nyckelord som används för att utföra operationer på värden och variabler i JavaScript.
+                De används hela tiden i programmering för att till exempel räkna, jämföra värden eller kontrollera villkor.
+            </p>
+
+            <ul>
+                <li><strong>Tilldelningsoperators:</strong> =, +=, -=, *=, /=</li>
+                <li><strong>Aritmetiska operators:</strong> +, -, *, /, %</li>
+                <li><strong>Jämförelseoperators:</strong> ==, ===, !=, >, <</li>
+                <li><strong>Logiska operators:</strong> &&, ||, !</li>
+                <li><strong>Övriga operators:</strong> typeof, instanceof</li>
+            </ul>
+
+            <h2>Tilldelningsoperators</h2>
+
+            <p>
+                Tilldelningsoperators används för att ge variabler värden.
+                Den vanligaste operatorn är <strong>=</strong>.
+            </p>
+
+            <div class="codeblock">
+    <pre><code>
+    // Tilldelar värdet 10 till variabeln score
+    let score = 10;
+
+    // Ökar score med 5
+    score += 5;
+
+    // Minskar score med 2
+    score -= 2;
+
+    console.log(score);
+    </code></pre>
+            </div>
+
+            <ul>
+                <li><strong>=</strong> tilldelar ett värde</li>
+                <li><strong>+=</strong> lägger till ett värde</li>
+                <li><strong>-=</strong> tar bort ett värde</li>
+                <li><strong>*=</strong> multiplicerar värdet</li>
+                <li><strong>/=</strong> dividerar värdet</li>
+            </ul>
+
+            <h2>Aritmetiska operators</h2>
+
+            <p>
+                Aritmetiska operators används för matematiska beräkningar.
+            </p>
+
+            <div class="codeblock">
+    <pre><code>
+    let a = 10;
+    let b = 5;
+
+    console.log(a + b); // Addition
+    console.log(a - b); // Subtraktion
+    console.log(a * b); // Multiplikation
+    console.log(a / b); // Division
+    console.log(a % b); // Modulus
+    </code></pre>
+            </div>
+
+            <ul>
+                <li><strong>+</strong> addition</li>
+                <li><strong>-</strong> subtraktion</li>
+                <li><strong>*</strong> multiplikation</li>
+                <li><strong>/</strong> division</li>
+                <li><strong>%</strong> returnerar resten</li>
+            </ul>
+
+            <h2>Jämförelseoperators</h2>
+
+            <p>
+                Jämförelseoperators används för att jämföra värden.
+                Resultatet blir alltid <strong>true</strong> eller <strong>false</strong>.
+            </p>
+
+            <div class="codeblock">
+    <pre><code>
+    let age = 18;
+
+    console.log(age > 15);   // true
+    console.log(age < 10);   // false
+    console.log(age == 18);  // true
+    console.log(age === 18); // true
+    </code></pre>
+            </div>
+
+            <ul>
+                <li><strong>==</strong> jämför värden</li>
+                <li><strong>===</strong> jämför värde och datatyp</li>
+                <li><strong>!=</strong> inte lika med</li>
+                <li><strong>></strong> större än</li>
+                <li><strong><</strong> mindre än</li>
+            </ul>
+
+            <h2>Logiska operators</h2>
+
+            <p>
+                Logiska operators används tillsammans med villkor och jämförelser.
+            </p>
+
+            <div class="codeblock">
+    <pre><code>
+    let isLoggedIn = true;
+    let isAdmin = false;
+
+    console.log(isLoggedIn && isAdmin); // false
+    console.log(isLoggedIn || isAdmin); // true
+    console.log(!isLoggedIn);           // false
+    </code></pre>
+            </div>
+
+            <ul>
+                <li><strong>&&</strong> betyder OCH</li>
+                <li><strong>||</strong> betyder ELLER</li>
+                <li><strong>!</strong> betyder INTE</li>
+            </ul>
+
+            <h2>Sammanfattning</h2>
+
+            <p>
+                Operators är en viktig del av JavaScript och används i nästan all kod.
+                De hjälper oss att räkna, jämföra värden och skapa logik i program.
+            </p>
+
+
+            <div class="quiz">
+
+            <h2>Quiz</h2>
+
+            <p><strong>Fråga 1:</strong> Vad gör + operatorn?</p>
+
+            <label><input type="radio" name="q1" value="a"> Adderar två värden</label><br>
+            <label><input type="radio" name="q1" value="b"> Subtraherar två värden</label><br>
+            <label><input type="radio" name="q1" value="c"> Multiplicerar två värden</label><br>
+
+            <br>
+
+            <p><strong>Fråga 2:</strong> Vad betyder === operatorn?</p>
+
+            <label><input type="radio" name="q2" value="a"> Jämför värden</label><br>
+            <label><input type="radio" name="q2" value="b"> Jämför värde och datatyp</label><br>
+            <label><input type="radio" name="q2" value="c"> Returnerar resten</label><br>
+
+            <br>
+
+            <button onclick="checkQuiz(['a','b'])">
+                Kontrollera svar
+            </button>
+
+            <p id="quiz-result"></p>
+
+        </div>  
+        </main>
+
+    </div>
+<script src="quiz.js"></script>
+</body>
+</html>

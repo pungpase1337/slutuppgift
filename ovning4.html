@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript kurs - If-satser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h2>JavaScript</h2>
+
+           <a href="index.html">Hem</a>
+            <a href="ovning1.html">Variabler</a>
+            <a href="ovning2.html">Funktioner</a>
+            <a href="ovning3.html">Operators</a>
+            <a class="active" href="ovning4.html">If-satser</a>
+            <a href="ovning5.html">Loops</a>
+            <a href="ovning6.html">Arrays</a>
+        </aside>
+
+        <main class="content">
+
+            <h1>Grunder: If-satser</h1>
+
+            <p>
+                If-satser används för att kontrollera villkor i JavaScript.
+                Med hjälp av if-satser kan program fatta beslut och köra olika kod beroende på om ett villkor är sant eller falskt.
+            </p>
+
+            <ul>
+                <li>Kontrollerar om ett villkor är sant</li>
+                <li>Kan köra olika kodblock</li>
+                <li>Används ofta tillsammans med jämförelseoperators</li>
+                <li>Är en viktig del av programmeringslogik</li>
+            </ul>
+
+            <h2>En enkel if-sats</h2>
+
+            <p>
+                En vanlig if-sats består av ett villkor inom parentes.
+                Om villkoret är sant körs koden inuti klamrarna.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let age = 18;
+
+if (age >= 18) {
+    console.log("Du är myndig.");
+}
+</code></pre>
+            </div>
+
+            <p>
+                I exemplet ovan kontrollerar programmet om variabeln
+                <strong>age</strong> är större än eller lika med 18.
+                Eftersom villkoret är sant skrivs texten ut i konsolen.
+            </p>
+
+            <h2>Else-satsen</h2>
+
+            <p>
+                Else används när vi vill köra kod om villkoret är falskt.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let age = 15;
+
+if (age >= 18) {
+    console.log("Du är myndig.");
+} else {
+    console.log("Du är inte myndig.");
+}
+</code></pre>
+            </div>
+
+            <ul>
+                <li><strong>if</strong> körs om villkoret är sant</li>
+                <li><strong>else</strong> körs om villkoret är falskt</li>
+            </ul>
+
+            <h2>Else if-satsen</h2>
+
+            <p>
+                Ibland vill man kontrollera flera olika villkor.
+                Då används <strong>else if</strong>.
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let score = 75;
+
+if (score >= 90) {
+    console.log("Du fick betyg A.");
+} else if (score >= 70) {
+    console.log("Du fick betyg C.");
+} else {
+    console.log("Du behöver öva mer.");
+}
+</code></pre>
+            </div>
+
+            <p>
+                Programmet börjar alltid med första villkoret.
+                Om det inte är sant går det vidare till nästa.
+            </p>
+
+            <ul>
+                <li>Programmet läser villkoren uppifrån och ner</li>
+                <li>Första sanna villkoret körs</li>
+                <li>Else används som ett sista alternativ</li>
+            </ul>
+
+            <h2>Logiska operators med if-satser</h2>
+
+            <p>
+                If-satser används ofta tillsammans med logiska operators som
+                <strong>&&</strong> (och) och <strong>||</strong> (eller).
+            </p>
+
+            <div class="codeblock">
+<pre><code>
+let isLoggedIn = true;
+let isAdmin = true;
+
+if (isLoggedIn && isAdmin) {
+    console.log("Välkommen administratör!");
+}
+</code></pre>
+            </div>
+
+            <p>
+                Här måste båda villkoren vara sanna för att koden ska köras.
+            </p>
+
+            <h2>Vanliga jämförelseoperators</h2>
+
+            <ul>
+                <li><strong>==</strong> lika med</li>
+                <li><strong>===</strong> exakt lika med</li>
+                <li><strong>!=</strong> inte lika med</li>
+                <li><strong>></strong> större än</li>
+                <li><strong><</strong> mindre än</li>
+                <li><strong>>=</strong> större än eller lika med</li>
+                <li><strong><=</strong> mindre än eller lika med</li>
+            </ul>
+
+            <h2>Sammanfattning</h2>
+
+            <p>
+                If-satser används för att skapa logik och beslut i program.
+                De är en av de viktigaste byggstenarna i JavaScript och används i nästan all programmering.
+            </p>
+
+            <ul>
+                <li><strong>if</strong> används för att kontrollera villkor</li>
+                <li><strong>else</strong> körs när villkoret är falskt</li>
+                <li><strong>else if</strong> används för flera villkor</li>
+                <li>Villkor returnerar alltid true eller false</li>
+            </ul>
+
+
+            <div class="quiz">
+
+            <h2>Quiz</h2>
+
+            <p><strong>Fråga 1:</strong> När körs en if-sats?</p>
+
+            <label><input type="radio" name="q1" value="a"> När villkoret är sant</label><br>
+            <label><input type="radio" name="q1" value="b"> När villkoret är falskt</label><br>
+            <label><input type="radio" name="q1" value="c"> Alltid</label><br>
+
+            <br>
+
+            <p><strong>Fråga 2:</strong> Vad händer i <strong>else</strong>-satsen?</p>
+
+            <label><input type="radio" name="q2" value="a"> Koden körs när villkoret är falskt</label><br>
+            <label><input type="radio" name="q2" value="b"> Koden körs alltid</label><br>
+            <label><input type="radio" name="q2" value="c"> Koden loopas</label><br>
+
+            <br>
+
+            <button onclick="checkQuiz(['a','a'])">
+                Kontrollera svar
+            </button>
+
+            <p id="quiz-result"></p>
+
+        </div>  
+        </main>
+
+    </div>
+<script src="quiz.js"></script>
+</body>
+</html>
